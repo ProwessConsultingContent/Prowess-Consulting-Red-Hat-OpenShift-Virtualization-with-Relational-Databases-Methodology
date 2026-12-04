@@ -7,7 +7,7 @@
 | Node count | 4 | 4 |
 | CPU | 2 x Intel® Xeon® Silver 4314 | 2 x Intel Xeon 6737P |
 | Memory | 512 GB | 1 TB |
-| Disk | 2 x 480 GB Intel® solid-state drive (SSD)<br>2 x 2 TB Intel SSD | 2 x 960 GB SSD<br>4 x 1.6 TB HPE SSD |
+| Disk | 2 x 480 GB Intel® solid-state drive (SSD)<br>2 x 2 TB Intel SSD | 2 x 960 GB SSD<br>4 x 1.6 TB SSD |
 | Operating System (OS) | Red Hat® Enterprise Linux® CoreOS® 9.6.20251219-0 (Plow) | Red Hat Enterprise Linux CoreOS 9.6.20260217-1 (Plow) |
 
 ## Cluster Configuration
