@@ -803,7 +803,7 @@ This section outlines the steps we took to set up and configure the Red Hat Open
 
 This section describes the test procedures for Windows Server® VMs on the Red Hat OpenShift 4.20 platform clusters.
 
-** Table 3. Windows Server® with Microsoft® SQL Server® test matrix**
+**Table 3. Windows Server® with Microsoft® SQL Server® test matrix**
 
 | Component | Intel® Xeon® Silver 4314 Processor–Based Red Hat® OpenShift® Cluster VMs | Intel Xeon 6737P Processor–Based Red Hat OpenShift Cluster VMs |
 |---|---|---|
