@@ -740,7 +740,7 @@ This section outlines the steps taken by Prowess Consulting’s engineers to set
 
 This section outlines the steps we took to set up and configure the Red Hat OpenShift clusters.
 
-** 2. Red Hat® OpenShift® cluster test matrix**
+**Table 2. Red Hat® OpenShift® cluster test matrix**
 
 | Component | Intel® Xeon® Silver 4314 Processor–Based Red Hat® OpenShift® Cluster VMs | Intel Xeon 6737P Processor–Based Red Hat OpenShift Cluster VMs |
 |---|---|---|
