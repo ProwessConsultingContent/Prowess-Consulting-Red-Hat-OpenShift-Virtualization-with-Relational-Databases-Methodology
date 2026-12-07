@@ -2,7 +2,7 @@
 
 **Table 1. Servers under test (SUTs)**
 
-| Component | Intel Generic Server | Intel Generic Server |
+| Component | 3rd Gen Intel® Xeon® Scalable Processor–Based Server | Intel Xeon 6 Processor–Based Server |
 |---|---|---|
 | Node count | 4 | 4 |
 | CPU | 2 x Intel® Xeon® Silver 4314 | 2 x Intel Xeon 6737P |
@@ -220,7 +220,7 @@ This section outlines the steps taken by Prowess Consulting’s engineers to set
       name: local-storage-operator
       namespace: openshift-local-storage
     spec:
-      channel: stable
+      channel: s
       name: local-storage-operator
       source: redhat-operators
       sourceNamespace: openshift-marketplace
@@ -231,7 +231,7 @@ This section outlines the steps taken by Prowess Consulting’s engineers to set
       name: kubernetes-nmstate-operator
       namespace: openshift-nmstate
     spec:
-      channel: stable
+      channel: s
       name: kubernetes-nmstate-operator
       source: redhat-operators
       sourceNamespace: openshift-marketplace
@@ -242,7 +242,7 @@ This section outlines the steps taken by Prowess Consulting’s engineers to set
       name: odf-operator
       namespace: openshift-storage
     spec:
-      channel: stable-4.20
+      channel: s-4.20
       name: odf-operator
       source: redhat-operators
       sourceNamespace: openshift-marketplace
@@ -253,7 +253,7 @@ This section outlines the steps taken by Prowess Consulting’s engineers to set
       name: kubevirt-hyperconverged
       namespace: openshift-cnv
     spec:
-      channel: stable
+      channel: s
       name: kubevirt-hyperconverged
       source: redhat-operators
       sourceNamespace: openshift-marketplace
@@ -480,7 +480,7 @@ This section outlines the steps taken by Prowess Consulting’s engineers to set
             resources:
               requests:
                 storage: 1Ti
-        portable: false
+        por: false
         replica: 1
     EOF
     ```
@@ -738,9 +738,9 @@ This section outlines the steps taken by Prowess Consulting’s engineers to set
 
 ## Red Hat OpenShift Cluster Configuration
 
-This section outlines the steps we took to set up and configure the Red Hat Open Shift clusters.
+This section outlines the steps we took to set up and configure the Red Hat OpenShift clusters.
 
-**Table 5. Red Hat® OpenShift® cluster test matrix**
+** 2. Red Hat® OpenShift® cluster test matrix**
 
 | Component | Intel® Xeon® Silver 4314 Processor–Based Red Hat® OpenShift® Cluster VMs | Intel Xeon 6737P Processor–Based Red Hat OpenShift Cluster VMs |
 |---|---|---|
@@ -803,7 +803,7 @@ This section outlines the steps we took to set up and configure the Red Hat Open
 
 This section describes the test procedures for Windows Server® VMs on the Red Hat OpenShift 4.20 platform clusters.
 
-**Table 2. Windows Server® with Microsoft® SQL Server® test matrix**
+** Table 3. Windows Server® with Microsoft® SQL Server® test matrix**
 
 | Component | Intel® Xeon® Silver 4314 Processor–Based Red Hat® OpenShift® Cluster VMs | Intel Xeon 6737P Processor–Based Red Hat OpenShift Cluster VMs |
 |---|---|---|
@@ -817,7 +817,7 @@ This section describes the test procedures for Windows Server® VMs on the Red H
 | Warehouse count | 56 | 56 |
 | Virtual user (VU) test | 1, 2, 4, 6, 8, 10, 12, and 16 | 1, 2, 4, 6, 8, 10, 12, and 16 |
 
-1. Create a VM with the configuration details in Table 2 for the given platform under test.
+1. Create a VM with the configuration details in Table 3 for the given platform under test.
 
 2. [Install Windows Server 2019 or Windows Server 2025](https://learn.microsoft.com/en-us/windows-server/get-started/install-windows-server?tabs=format-ntfs%2Cdesktop-experience&pivots=windows-server-2025), accepting the default settings.
 
@@ -1000,7 +1000,7 @@ This section describes the test procedures for Windows Server® VMs on the Red H
 
 This section describes the test procedures for Ubuntu® VMs on Red Hat OpenShift 4.20 platform clusters.
 
-**Table 3. Ubuntu® with MySQL® test matrix**
+**Table 4. Ubuntu® with MySQL® test matrix**
 
 | Component | Intel® Xeon® Silver 4314 Processor–Based Red Hat® OpenShift® Cluster VMs | Intel Xeon 6737P Processor–Based Red Hat OpenShift Cluster VMs |
 |---|---|---|
@@ -1014,7 +1014,7 @@ This section describes the test procedures for Ubuntu® VMs on Red Hat OpenShift
 | Warehouse count | 54 | 54 |
 | VU test | 1, 2, 4, 6, 8, 10, 12, and 16 | 1, 2, 4, 6, 8, 10, 12, and 16 |
 
-1. Create a VM with the configuration details in Table 3 for the given platform under test.
+1. Create a VM with the configuration details in Table 4 for the given platform under test.
 
 2. [Install Ubuntu Server 22.04.5 or Ubuntu Server 24.04](https://ubuntu.com/server/docs/tutorial/basic-installation/).
 
@@ -1130,7 +1130,7 @@ This section describes the test procedures for Ubuntu® VMs on Red Hat OpenShift
 
 This section describes the test procedures for Ubuntu VM on Red Hat OpenShift 4.20 platform clusters.
 
-**Table 4. Ubuntu® with PostgreSQL® test matrix**
+**Table 5. Ubuntu® with PostgreSQL® test matrix**
 
 | Component | Intel® Xeon® Silver 4314 Processor–Based Red Hat® OpenShift® Cluster VMs | Intel Xeon 6737P Processor–Based Red Hat OpenShift Cluster VMs |
 |---|---|---|
@@ -1144,7 +1144,7 @@ This section describes the test procedures for Ubuntu VM on Red Hat OpenShift 4.
 | Warehouse count | 54 | 54 |
 | VU test | 1, 2, 4, 6, 8, 10, 12, and 16 | 1, 2, 4, 6, 8, 10, 12, and16 |
 
-1. Create a VM with the configuration details in Table 4 for the given platform under test.
+1. Create a VM with the configuration details in Table 5 for the given platform under test.
 
 2. Install [Ubuntu Server 22.04.5 or Ubuntu Server 24.04](https://ubuntu.com/server/docs/tutorial/basic-installation/).
 
@@ -1254,4 +1254,4 @@ Copyright © 2026 Prowess Consulting, LLC. All rights reserved.
 
 Other trademarks are the property of their respective owners.
 
-1126/260113
+1226/260113
